@@ -1,0 +1,9 @@
+# Copy to terraform.tfvars and fill with your own values. terraform.tfvars is gitignored.
+tenancy_ocid        = "ocid1.tenancy.oc1..exampleplaceholder"
+region              = "ap-mumbai-1"
+compartment_ocid    = "ocid1.compartment.oc1..exampleplaceholder"
+availability_domain = "Uocm:AP-MUMBAI-1-AD-1"
+subnet_id           = "ocid1.subnet.oc1.ap-mumbai-1.exampleplaceholder"
+instance_configuration_id = "ocid1.instanceconfiguration.oc1.ap-mumbai-1.exampleplaceholder"
+min_size            = 2
+max_size            = 10
