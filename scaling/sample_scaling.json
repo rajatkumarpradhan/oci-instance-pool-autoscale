@@ -1,0 +1,11 @@
+{
+  "_comment": "SIMULATED autoscaling document, hand-written to demo the auditor. Not an export from OCI.",
+  "pool": {"min_size": 2, "max_size": 10, "initial_size": 2, "boot_seconds": 240},
+  "policy": {
+    "cool_down_seconds": 300,
+    "rules": [
+      {"metric": "CPU_UTILIZATION", "operator": "GT", "threshold": 70, "action": "CHANGE_COUNT_BY", "value": 1},
+      {"metric": "CPU_UTILIZATION", "operator": "LT", "threshold": 20, "action": "CHANGE_COUNT_BY", "value": -1}
+    ]
+  }
+}
